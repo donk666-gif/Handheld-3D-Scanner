@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<launch>
+  
+    <param name="input_photo_path"  value="/home/yjh/sensor_ws/data/photo/9.bmp" />  
+    <param name="intrinsic_path"    value="/home/yjh/sensor_ws/data/parameters/intrinsic.txt" /> 
+    <param name="ouput_path"        value="/home/yjh/sensor_ws/data/corner_photo.txt" />
+    
+    <node pkg="camera_lidar_calibration" name="cornerPhoto" type="cornerPhoto" output="screen"></node>
+
+</launch>
+

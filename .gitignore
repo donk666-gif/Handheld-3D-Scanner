@@ -1,0 +1,16 @@
+# 忽略所有工作空间的编译产物
+**/build/
+**/devel/
+**/install/
+.catkin_workspace
+
+# 忽略大数据包和标定中间数据
+*.bag
+*.bag.active
+**/my_calib_data/
+*.pcd
+
+# 忽略系统日志和临时文件
+.vscode/
+.idea/
+.cache/

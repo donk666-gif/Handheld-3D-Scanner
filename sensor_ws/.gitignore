@@ -1,0 +1,18 @@
+# 忽略编译生成文件夹
+build/
+devel/
+install/
+.catkin_workspace
+
+# 忽略所有 ROS 数据包 (防止撑爆仓库)
+*.bag
+*.bag.active
+
+# 忽略标定产生的中间数据文件夹
+my_calib_data/
+
+# 忽略 IDE 产生的临时文件
+.vscode/
+.idea/
+.pcd
+*.swp
