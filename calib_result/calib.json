@@ -1,0 +1,22 @@
+{
+  "camera": {
+    "camera_model": "plumb_bob",
+    "distortion_coeffs": [0.0, 0.0, 0.0, 0.0, 0.0],
+    "intrinsics": [
+      1034.0965576171875,
+      1034.0965576171875,
+      642.3015747070313,
+      377.737548828125
+    ]
+  },
+  "meta": {
+    "bag_names": [
+      "calibration_ready_v2.bag"
+    ],
+    "camera_info_topic": "/oak/rgb/camera_info",
+    "data_path": "/home/yjh/Scanner_Workspace/Handheld_3D_Scanner/input_bags",
+    "image_topic": "/oak/rgb/image_rect",
+    "intensity_channel": "intensity",
+    "points_topic": "/livox/pcl2"
+  }
+}

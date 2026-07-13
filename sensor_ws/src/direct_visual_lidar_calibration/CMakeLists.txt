@@ -26,7 +26,7 @@ find_package(GTSAM REQUIRED)
 find_package(OpenCV REQUIRED)
 find_package(Boost REQUIRED COMPONENTS filesystem program_options date_time)
 find_package(Iridescence REQUIRED)
-
+set_target_properties(Iridescence::iridescence PROPERTIES IMPORTED_GLOBAL TRUE)
 set(OLD_DISTRO "humble;galactic;foxy")
 if($ENV{ROS_DISTRO} IN_LIST OLD_DISTRO)
   add_definitions(-DCV_BRIDGE_INCLUDE_H)

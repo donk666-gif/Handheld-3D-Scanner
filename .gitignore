@@ -1,16 +1,19 @@
-# 忽略所有工作空间的编译产物
-**/build/
-**/devel/
-**/install/
+# 忽略 ROS 编译的临时和生成文件
+devel/
+build/
+logs/
 .catkin_workspace
 
-# 忽略大数据包和标定中间数据
-*.bag
-*.bag.active
-**/my_calib_data/
-*.pcd
+# 忽略你的大型标定录像包（核心！bag太大了千万别传）
+input_bags/
 
-# 忽略系统日志和临时文件
+# 忽略临时标定结果（或者如果你想共享 calib.json 可以不忽略，这里建议保留代码纯净）
+# calib_result/
+
+# 忽略 Python 缓存
+__pycache__/
+*.pyc
+
+# 忽略 IDE 配置文件
 .vscode/
 .idea/
-.cache/
